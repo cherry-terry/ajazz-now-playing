@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  :root { --text:#d6d6d6; --sub:#8e8e8e; --field:#3a3a3a; --line:#4a4a4a; --accent:#ffb800; --ok:#3ddc5a; --bad:#ff6b61; --warn:#ffcf6b; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:10px 12px 14px; font:12px/1.45 "Segoe UI", Arial, sans-serif; color:var(--text); background:transparent; }
+  h2 { margin:0; font-size:13px; font-weight:600; }
+  .sub { color:var(--sub); font-size:11px; margin:1px 0 6px; }
+  label.f { display:block; color:var(--sub); margin:10px 0 4px; }
+  select, input[type=text], input[type=password], input[type=number] { width:100%; height:26px; padding:0 6px; color:var(--text); background:var(--field); border:1px solid var(--line); border-radius:4px; font:inherit; }
+  .row2 { display:grid; grid-template-columns:1fr 84px; gap:8px; }
+  .btn { width:100%; height:28px; margin-top:10px; color:#000; background:var(--accent); border:1px solid var(--accent); border-radius:4px; font:inherit; font-weight:600; cursor:pointer; }
+  .section { margin-top:16px; padding-top:10px; border-top:1px solid var(--line); }
+  .section > summary { cursor:pointer; color:var(--sub); font-size:11px; letter-spacing:.04em; text-transform:uppercase; list-style:none; display:flex; align-items:center; gap:6px; }
+  .section > summary::-webkit-details-marker { display:none; }
+  .status { display:flex; align-items:center; gap:6px; margin-top:8px; }
+  .dot { width:8px; height:8px; border-radius:50%; flex:none; background:var(--sub); }
+  .dot.ok { background:var(--ok); } .dot.bad { background:var(--bad); } .dot.wait { background:var(--warn); }
+  .hint { color:var(--sub); font-size:11px; margin:8px 0 0; }
+  .checks { margin-top:4px; max-height:180px; overflow:auto; border:1px solid var(--line); border-radius:4px; padding:4px 6px; }
+  .checks label { display:flex; align-items:center; gap:6px; margin:3px 0; }
+  .empty { color:var(--sub); margin:6px 0; }
+  .foot { margin-top:18px; padding-top:8px; border-top:1px solid var(--line); color:var(--sub); font-size:11px; display:flex; justify-content:space-between; align-items:center; opacity:.8; }
+  .foot a { color:var(--sub); text-decoration:none; }
+  .foot a:hover { color:var(--text); text-decoration:underline; }
+  button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible { outline:2px solid var(--accent); outline-offset:1px; }
+  [hidden] { display:none !important; }
+  .faces { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin-top:4px; }
+  .faces button { padding:3px; background:none; border:2px solid transparent; border-radius:10px; color:var(--sub); font:inherit; font-size:11px; cursor:pointer; }
+  .faces img { display:block; width:100%; border-radius:7px; margin-bottom:2px; }
+  .faces button[aria-pressed=true] { border-color:var(--accent); color:var(--text); }
+</style>
+<style>html{background:#2d2d2d}</style>
+</head>
+<body>
+<section>
+  <div data-for="track"><h2>Track</h2><p class="sub">Shows what is playing. Tap to play or pause.</p></div>
+  <div data-for="play"><h2>Play / Pause</h2><p class="sub">Tap to play or pause.</p></div>
+  <div data-for="prev"><h2>Previous</h2><p class="sub">Tap for the previous track. Many players first go back to the start of the track.</p></div>
+  <div data-for="next"><h2>Next</h2><p class="sub">Tap for the next track.</p></div>
+  <div data-for="vu"><h2>VU Meter</h2><p class="sub">Shows how loud the player is right now. Tap to play or pause.</p></div>
+  <div data-for="back"><h2>Back 10 s</h2><p class="sub">Tap to go back 10 seconds. Quick taps add up.</p></div>
+  <div data-for="forward"><h2>Forward 10 s</h2><p class="sub">Tap to skip 10 seconds ahead. Quick taps add up.</p></div>
+  <div data-for="mute"><h2>Mute</h2><p class="sub">Mutes only this player, not the whole PC. A browser is muted with all its tabs.</p></div>
+  <div data-for="shuffle"><h2>Shuffle</h2><p class="sub">Turns shuffle on or off. The key is dim when the player does not let other programs do it, as in Apple Music and browsers.</p></div>
+  <div data-for="repeat"><h2>Repeat</h2><p class="sub">Off, repeat all, repeat one track. The key is dim when the player does not let other programs do it.</p></div>
+  <div data-for="pick"><h2>Player</h2><p class="sub">Tap to choose the next open program, hold to go back to automatic. Keys set to "Whatever is playing" follow this choice.</p></div>
+  <div data-for="volume"><h2>Player Volume</h2><p class="sub">Turn the dial to change the volume of the player, press to play or pause. The Track key shows the volume while you turn.</p></div>
+  <div data-for="track vu strip"><label class="f">Look</label><div class="faces" id="faces"></div></div>
+  <div data-for="track vu play prev next back forward mute shuffle repeat volume"><label class="f" for="player">Player</label>
+  <select id="player"></select></div>
+  <p class="hint" data-hint="browser" hidden>All browsers count as one player. The volume changes for the whole browser, not for one tab.</p>
+  <div data-for="track vu"><label class="f" for="hold">Hold the key</label>
+  <select id="hold"><option value="next">Next track</option><option value="prev">Previous track</option><option value="none">Nothing</option></select></div>
+  <div data-for="volume"><label class="f" for="step">Volume step</label>
+  <select id="step"><option value="2">2%</option><option value="5">5%</option><option value="10">10%</option></select></div>
+</section>
+<div class="section">
+  <h2>Players Windows sees now</h2>
+  <div id="now"></div>
+  <p class="hint">A program is missing? It shows up here after you start playing in it. If it does not, it does not report to Windows media controls and the plugin cannot see it.</p>
+</div>
+<footer class="foot"><span>&copy; 2026 cherry-terry</span><a href="#" id="gh">github.com/cherry-terry</a></footer>
+<script>
+const LOOKS = { track:{ cover:'Cover', wave:'Wave', full:'Full cover' }, vu:{ needle:'Needle', ladder:'Ladder', pulse:'Pulse' }, volume:{ vu:'VU', cover:'Cover', stereo:'Stereo', tape:'Tape' } }, DEF = { player:'', hold:'next', step:5 };
+let strip = false, ws, uuid, action, kind, settings = {}, state = null;
+const $ = id => document.getElementById(id);
+function connectElgatoStreamDeckSocket(port, inUUID, registerEvent, info, actionInfo) {
+  uuid = inUUID;
+  try { const a = JSON.parse(actionInfo); action = a.action; settings = (a.payload && a.payload.settings) || {}; strip = !!a.payload && a.payload.controller === 'Encoder'; } catch (_) {}
+  kind = (action || '').split('.').pop();
+  ws = new WebSocket('ws://127.0.0.1:' + port);
+  ws.onopen = () => { ws.send(JSON.stringify({ event: registerEvent, uuid })); toPlugin({ type:'hello' }); };
+  ws.onmessage = e => {
+    const m = JSON.parse(e.data);
+    if (m.event === 'didReceiveSettings' && m.payload) { settings = m.payload.settings || {}; render(); }
+    if (m.event === 'sendToPropertyInspector' && m.payload && m.payload.type === 'state') { state = m.payload; render(); }
+  };
+  setup(); render();
+}
+const connectSocket = connectElgatoStreamDeckSocket;
+const toPlugin = payload => ws && ws.readyState === 1 && ws.send(JSON.stringify({ event:'sendToPlugin', action, context: uuid, payload }));
+function save(part) {
+  settings = Object.assign({}, settings, part);
+  ws.send(JSON.stringify({ event:'setSettings', context: uuid, payload: settings }));
+  toPlugin({ type:'settings', settings }); render();
+}
+function setup() {
+  document.querySelectorAll('[data-for]').forEach(el => { el.hidden = !el.dataset.for.split(' ').some(x => x === kind || (x === 'strip' && strip)); });
+  for (const [k, name] of Object.entries(LOOKS[kind] || {})) {
+    const b = document.createElement('button'), i = document.createElement('img');
+    i.alt = ''; b.dataset.look = k; b.append(i, name);
+    b.addEventListener('click', () => save({ look: k }));
+    $('faces').append(b);
+  }
+  $('player').addEventListener('change', () => save({ player: $('player').value }));
+  $('hold').addEventListener('change', () => save({ hold: $('hold').value }));
+  $('step').addEventListener('change', () => save({ step: +$('step').value }));
+  $('gh').addEventListener('click', e => { e.preventDefault(); if (ws && ws.readyState === 1) ws.send(JSON.stringify({ event:'openUrl', payload:{ url:'https://github.com/cherry-terry' } })); });
+}
+function render() {
+  const s = Object.assign({ look: Object.keys(LOOKS[kind] || { x:0 })[0] }, DEF, settings), list = [{ id:'', name:'Whatever is playing' }, ...(state ? state.players : [])];
+  if (s.player && !list.some(p => p.id === s.player)) list.push({ id: s.player, name: s.player });
+  const key = JSON.stringify(list), sel = $('player');
+  if (sel._key !== key) { sel._key = key; sel.replaceChildren(...list.map(p => new Option(p.name + (p.open ? ' (open)' : ''), p.id))); }
+  sel.value = s.player; $('hold').value = s.hold; $('step').value = s.step;
+  document.querySelector('[data-hint]').hidden = s.player !== 'browser';
+  document.querySelectorAll('[data-look]').forEach(b => { b.setAttribute('aria-pressed', b.dataset.look === s.look); if (state) b.firstChild.src = state.previews[b.dataset.look]; });
+  const row = (cls, text) => { const d = document.createElement('div'), i = document.createElement('i'), t = document.createElement('span'); d.className = 'status'; i.className = 'dot ' + cls; t.textContent = text; d.append(i, t); return d; };
+  $('now').replaceChildren(...(!state ? [row('wait', 'Waiting for the plugin')] : state.broken ? [row('bad', 'The plugin cannot reach Windows media controls. An antivirus may block bin\\nowplaying.exe.')] : state.now.length ? state.now.map(p => row(p.playing ? 'ok' : '', p.name + (p.title ? ': ' + p.title : ''))) : [row('', 'Nothing is playing')]));
+}
+</script>
+</body>
+</html>

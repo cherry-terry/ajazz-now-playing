@@ -1,0 +1,263 @@
+{
+  "UUID": "com.ulanzi.ulanzistudio.diynowplaying",
+  "Name": "Now Playing",
+  "Version": "1.0.0",
+  "Author": "cherry-terry",
+  "Description": "Universal music control for Spotify, Apple Music, Deezer and YouTube Music: cover, title, progress, volume and a live VU meter on your keys and dials. Beta for Ulanzi decks.",
+  "Icon": "static/plugin.png",
+  "Category": "Now Playing",
+  "CategoryIcon": "static/plugin.png",
+  "CodePath": "plugin/index.js",
+  "Type": "JavaScript",
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Actions": [
+    {
+      "Name": "Track",
+      "UUID": "com.ulanzi.ulanzistudio.diynowplaying.track",
+      "Icon": "static/list-track.png",
+      "Tooltip": "What is playing now. Tap: play or pause, hold: next track",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Track",
+          "Image": "static/track.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "VU Meter",
+      "UUID": "com.ulanzi.ulanzistudio.diynowplaying.vu",
+      "Icon": "static/list-vu.png",
+      "Tooltip": "Live sound level of the player. Tap: play or pause",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "VU Meter",
+          "Image": "static/vu.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Play / Pause",
+      "UUID": "com.ulanzi.ulanzistudio.diynowplaying.play",
+      "Icon": "static/list-play.png",
+      "Tooltip": "Play or pause the music",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Play / Pause",
+          "Image": "static/play.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Previous",
+      "UUID": "com.ulanzi.ulanzistudio.diynowplaying.prev",
+      "Icon": "static/list-prev.png",
+      "Tooltip": "Previous track",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Previous",
+          "Image": "static/prev.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Next",
+      "UUID": "com.ulanzi.ulanzistudio.diynowplaying.next",
+      "Icon": "static/list-next.png",
+      "Tooltip": "Next track",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Next",
+          "Image": "static/next.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Back 10 s",
+      "UUID": "com.ulanzi.ulanzistudio.diynowplaying.back",
+      "Icon": "static/list-back.png",
+      "Tooltip": "Go back 10 seconds",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Back 10 s",
+          "Image": "static/back.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Forward 10 s",
+      "UUID": "com.ulanzi.ulanzistudio.diynowplaying.forward",
+      "Icon": "static/list-forward.png",
+      "Tooltip": "Skip 10 seconds ahead",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Forward 10 s",
+          "Image": "static/forward.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Mute",
+      "UUID": "com.ulanzi.ulanzistudio.diynowplaying.mute",
+      "Icon": "static/list-mute.png",
+      "Tooltip": "Mute only the player, not the whole PC",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Mute",
+          "Image": "static/mute.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Shuffle",
+      "UUID": "com.ulanzi.ulanzistudio.diynowplaying.shuffle",
+      "Icon": "static/list-shuffle.png",
+      "Tooltip": "Turn shuffle on or off, if the player allows it",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Shuffle",
+          "Image": "static/shuffle.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Repeat",
+      "UUID": "com.ulanzi.ulanzistudio.diynowplaying.repeat",
+      "Icon": "static/list-repeat.png",
+      "Tooltip": "Repeat off, all, one track, if the player allows it",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Repeat",
+          "Image": "static/repeat.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Player",
+      "UUID": "com.ulanzi.ulanzistudio.diynowplaying.pick",
+      "Icon": "static/list-pick.png",
+      "Tooltip": "Choose which program the keys follow. Hold for automatic",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Player",
+          "Image": "static/pick.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Player Volume",
+      "UUID": "com.ulanzi.ulanzistudio.diynowplaying.volume",
+      "Icon": "static/list-volume.png",
+      "Tooltip": "Dial: turn to change the volume of the player, press to play or pause",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Player Volume",
+          "Image": "static/volume.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Encoder"
+      ],
+      "Devices": [],
+      "Encoder": {
+        "layout": "$UA1"
+      }
+    }
+  ]
+}

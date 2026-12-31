@@ -1,0 +1,254 @@
+{
+  "Actions": [
+    {
+      "Name": "Track",
+      "UUID": "com.diy.nowplaying.track",
+      "Icon": "static/list-track.png",
+      "Tooltip": "What is playing now. Tap: play or pause, hold: next track",
+      "States": [
+        {
+          "Image": "static/track.png",
+          "ShowTitle": false
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "VU Meter",
+      "UUID": "com.diy.nowplaying.vu",
+      "Icon": "static/list-vu.png",
+      "Tooltip": "Live sound level of the player. Tap: play or pause",
+      "States": [
+        {
+          "Image": "static/vu.png",
+          "ShowTitle": false
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Play / Pause",
+      "UUID": "com.diy.nowplaying.play",
+      "Icon": "static/list-play.png",
+      "Tooltip": "Play or pause the music",
+      "States": [
+        {
+          "Image": "static/play.png",
+          "ShowTitle": false
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Previous",
+      "UUID": "com.diy.nowplaying.prev",
+      "Icon": "static/list-prev.png",
+      "Tooltip": "Previous track",
+      "States": [
+        {
+          "Image": "static/prev.png",
+          "ShowTitle": false
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Next",
+      "UUID": "com.diy.nowplaying.next",
+      "Icon": "static/list-next.png",
+      "Tooltip": "Next track",
+      "States": [
+        {
+          "Image": "static/next.png",
+          "ShowTitle": false
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Back 10 s",
+      "UUID": "com.diy.nowplaying.back",
+      "Icon": "static/list-back.png",
+      "Tooltip": "Go back 10 seconds",
+      "States": [
+        {
+          "Image": "static/back.png",
+          "ShowTitle": false
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Forward 10 s",
+      "UUID": "com.diy.nowplaying.forward",
+      "Icon": "static/list-forward.png",
+      "Tooltip": "Skip 10 seconds ahead",
+      "States": [
+        {
+          "Image": "static/forward.png",
+          "ShowTitle": false
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Mute",
+      "UUID": "com.diy.nowplaying.mute",
+      "Icon": "static/list-mute.png",
+      "Tooltip": "Mute only the player, not the whole PC",
+      "States": [
+        {
+          "Image": "static/mute.png",
+          "ShowTitle": false
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Shuffle",
+      "UUID": "com.diy.nowplaying.shuffle",
+      "Icon": "static/list-shuffle.png",
+      "Tooltip": "Turn shuffle on or off, if the player allows it",
+      "States": [
+        {
+          "Image": "static/shuffle.png",
+          "ShowTitle": false
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Repeat",
+      "UUID": "com.diy.nowplaying.repeat",
+      "Icon": "static/list-repeat.png",
+      "Tooltip": "Repeat off, all, one track, if the player allows it",
+      "States": [
+        {
+          "Image": "static/repeat.png",
+          "ShowTitle": false
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Player",
+      "UUID": "com.diy.nowplaying.pick",
+      "Icon": "static/list-pick.png",
+      "Tooltip": "Choose which program the keys follow. Hold for automatic",
+      "States": [
+        {
+          "Image": "static/pick.png",
+          "ShowTitle": false
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Player Volume",
+      "UUID": "com.diy.nowplaying.volume",
+      "Icon": "static/list-volume.png",
+      "Tooltip": "Knob: turn to change the volume of the player, press to play or pause",
+      "States": [
+        {
+          "Image": "static/volume.png",
+          "ShowTitle": false
+        }
+      ],
+      "Controllers": [
+        "Knob"
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    }
+  ],
+  "SDKVersion": 3,
+  "Author": "cherry-terry",
+  "Name": "Now Playing",
+  "Icon": "static/plugin.png",
+  "CategoryIcon": "static/plugin.png",
+  "Category": "Now Playing",
+  "CodePathWin": "plugin/index.js",
+  "Description": "Universal music control for Spotify, Apple Music, Deezer and YouTube Music: cover, title, progress, volume and a live VU meter on your keys and knobs",
+  "Version": "1.0.0",
+  "URL": "https://github.com/cherry-terry",
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Software": {
+    "MinimumVersion": "3.10.188.226"
+  },
+  "Nodejs": {
+    "Version": "20"
+  }
+}
