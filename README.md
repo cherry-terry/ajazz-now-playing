@@ -51,8 +51,8 @@ Other players work too if they show up in the media controls of Windows. A playe
 
 | Device | Download | Status |
 |---|---|---|
-| Ajazz AKP03E | [NowPlaying-v1.0.0.zip](https://github.com/cherry-terry/ajazz-now-playing/releases/latest/download/NowPlaying-v1.0.0.zip) | ✅ Tested: keys and knobs |
-| Other Ajazz, MiraBox and VSDinside devices with the Stream Dock app, Fifine AmpliGame D6 | [NowPlaying-v1.0.0.zip](https://github.com/cherry-terry/ajazz-now-playing/releases/latest/download/NowPlaying-v1.0.0.zip) | 🟡 Should work, not tested |
+| Ajazz AKP03E | [NowPlaying-v1.0.1.zip](https://github.com/cherry-terry/ajazz-now-playing/releases/latest/download/NowPlaying-v1.0.1.zip) | ✅ Tested: keys and knobs |
+| Other Ajazz, MiraBox and VSDinside devices with the Stream Dock app, Fifine AmpliGame D6 | [NowPlaying-v1.0.1.zip](https://github.com/cherry-terry/ajazz-now-playing/releases/latest/download/NowPlaying-v1.0.1.zip) | 🟡 Should work, not tested |
 | Elgato Stream Deck, Stream Deck + with its touch strip | [com.diy.nowplaying.streamDeckPlugin](https://github.com/cherry-terry/ajazz-now-playing/releases/latest/download/com.diy.nowplaying.streamDeckPlugin) | 🧪 Beta, not tested on a device |
 | Ulanzi D200, D200H, D200X, Dial | [NowPlaying-Ulanzi-beta.zip](https://github.com/cherry-terry/ajazz-now-playing/releases/latest/download/NowPlaying-Ulanzi-beta.zip) | 🧪 Beta, not tested on a device |
 

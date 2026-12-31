@@ -237,7 +237,7 @@
   "Category": "Now Playing",
   "CodePathWin": "plugin/index.js",
   "Description": "Universal music control for Spotify, Apple Music, Deezer and YouTube Music: cover, title, progress, volume and a live VU meter on your keys and knobs",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "URL": "https://github.com/cherry-terry",
   "OS": [
     {

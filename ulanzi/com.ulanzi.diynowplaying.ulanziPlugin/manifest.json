@@ -1,7 +1,7 @@
 {
   "UUID": "com.ulanzi.ulanzistudio.diynowplaying",
   "Name": "Now Playing",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "Author": "cherry-terry",
   "Description": "Universal music control for Spotify, Apple Music, Deezer and YouTube Music: cover, title, progress, volume and a live VU meter on your keys and dials. Beta for Ulanzi decks.",
   "Icon": "static/plugin.png",
