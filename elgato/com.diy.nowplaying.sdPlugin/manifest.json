@@ -4,7 +4,7 @@
   "Name": "Now Playing",
   "Version": "1.0.1.0",
   "Author": "cherry-terry",
-  "Description": "Universal music control for Spotify, Apple Music, Deezer and YouTube Music: cover, title, progress, volume and a live VU meter on your keys and dials. Beta for Elgato Stream Deck.",
+  "Description": "Universal music control for Spotify, Apple Music, Deezer and YouTube Music: cover, title, progress, volume and a live VU meter on your keys and dials.",
   "URL": "https://deck.k10pixel.com/?app=now-playing",
   "Icon": "static/plugin",
   "Category": "Now Playing",

@@ -6,7 +6,7 @@
 
 **Cover, title, progress, volume and a live VU meter on your deck. One set of keys for every player, no account to connect**
 
-Works with Ajazz AKP03E and Stream Dock. There are also versions for [Elgato Stream Deck](elgato) and [Ulanzi decks](ulanzi), both in beta.
+Works with Ajazz AKP03E and Stream Dock. There are also versions for [Elgato Stream Deck](elgato) and, in beta, for [Ulanzi decks](ulanzi).
 
 [![Download](https://img.shields.io/badge/⬇_Download-ZIP-2ecc71?style=for-the-badge)](https://github.com/cherry-terry/ajazz-now-playing/releases/latest)
 [![Live demo](https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge)](https://deck.k10pixel.com/?app=now-playing)
@@ -16,7 +16,7 @@ Works with Ajazz AKP03E and Stream Dock. There are also versions for [Elgato Str
 ![Device](https://img.shields.io/badge/device-Ajazz_AKP03E_%7C_any_Stream_Dock-3ddc84)
 ![Platform](https://img.shields.io/badge/platform-Windows_10%2F11-0078d4)
 ![No admin](https://img.shields.io/badge/admin_rights-not_needed-3ddc84)
-[![Elgato](https://img.shields.io/badge/Elgato_Stream_Deck-beta-f3fe39)](elgato)
+[![Elgato](https://img.shields.io/badge/Elgato_Stream_Deck-supported-3ddc84)](elgato)
 [![Ulanzi](https://img.shields.io/badge/Ulanzi-beta-f3fe39)](ulanzi)
 ![License](https://img.shields.io/github/license/cherry-terry/ajazz-now-playing)
 
@@ -53,7 +53,7 @@ Other players work too if they show up in the media controls of Windows. A playe
 |---|---|---|
 | Ajazz AKP03E | [NowPlaying-v1.0.1.zip](https://github.com/cherry-terry/ajazz-now-playing/releases/latest/download/NowPlaying-v1.0.1.zip) | ✅ Tested: keys and knobs |
 | Other Ajazz, MiraBox and VSDinside devices with the Stream Dock app, Fifine AmpliGame D6 | [NowPlaying-v1.0.1.zip](https://github.com/cherry-terry/ajazz-now-playing/releases/latest/download/NowPlaying-v1.0.1.zip) | 🟡 Should work, not tested |
-| Elgato Stream Deck, Stream Deck + with its touch strip | [com.diy.nowplaying.streamDeckPlugin](https://github.com/cherry-terry/ajazz-now-playing/releases/latest/download/com.diy.nowplaying.streamDeckPlugin) | 🧪 Beta, not tested on a device |
+| Elgato Stream Deck, Stream Deck + with its touch strip | [com.diy.nowplaying.streamDeckPlugin](https://github.com/cherry-terry/ajazz-now-playing/releases/latest/download/com.diy.nowplaying.streamDeckPlugin) | ✅ Tested with Stream Deck Mobile |
 | Ulanzi D200, D200H, D200X, Dial | [NowPlaying-Ulanzi-beta.zip](https://github.com/cherry-terry/ajazz-now-playing/releases/latest/download/NowPlaying-Ulanzi-beta.zip) | 🧪 Beta, not tested on a device |
 
 On a device without knobs everything works except the volume: a key can mute the player, but cannot change its volume.
@@ -71,7 +71,7 @@ On a device without knobs everything works except the volume: a key can mute the
 3. Start Stream Dock.
 4. Drag actions from the **Now Playing** category onto your keys and knobs, then start some music.
 
-### Elgato Stream Deck (beta)
+### Elgato Stream Deck
 
 1. Download [com.diy.nowplaying.streamDeckPlugin](https://github.com/cherry-terry/ajazz-now-playing/releases/latest/download/com.diy.nowplaying.streamDeckPlugin).
 2. Double-click the file and confirm the installation in the Stream Deck app.
@@ -89,7 +89,7 @@ Needs Windows and the Stream Deck app 7.1 or newer. The touch strip has four loo
    `%APPDATA%\Ulanzi\UlanziDeck\Plugins\`
 4. Start Ulanzi Studio and drag actions from the **Now Playing** category onto your keys or dials.
 
-Both beta versions were tested on simulated devices only. If something does not work, please [open an issue](https://github.com/cherry-terry/ajazz-now-playing/issues/new).
+The Ulanzi version was tested on a simulated device only. If something does not work, please [open an issue](https://github.com/cherry-terry/ajazz-now-playing/issues/new).
 
 ## 🎮 Actions
 

@@ -1,8 +1,8 @@
-# Now Playing on Elgato Stream Deck (beta)
+# Now Playing on Elgato Stream Deck
 
 Universal control for Spotify, Apple Music, Deezer and YouTube Music.
 
-**Not tested on a real Stream Deck yet.** It passed the Elgato validator and tests on a simulated Stream Deck. If something does not work, please [open an issue](https://github.com/cherry-terry/ajazz-now-playing/issues/new).
+Tested in the Stream Deck app with Stream Deck Mobile. If something does not work, please [open an issue](https://github.com/cherry-terry/ajazz-now-playing/issues/new).
 
 ## Install
 
